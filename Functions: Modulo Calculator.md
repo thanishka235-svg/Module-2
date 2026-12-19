@@ -12,8 +12,12 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+<img width="627" height="347" alt="Screenshot 2026-12-19 204036" src="https://github.com/user-attachments/assets/d4b671f3-e602-4275-b06c-9f4a05b3b863" />
+
 
 ## Output
+<img width="250" height="107" alt="Screenshot 2026-12-19 204045" src="https://github.com/user-attachments/assets/9f6cb6e3-7aca-4c74-b1eb-203ef1613cb1" />
+
 
 ## Result
+The Python program successfully defines a function result(a, b) that accepts two integer inputs from the user, computes their remainder using the modulo (%) operator, and prints the result.
